@@ -8,3 +8,5 @@ print("test 2")
 
 sum = a + b
 print("Sum : ",sum)
+sum+=sum
+print("sum is: ",sum)
